@@ -25,17 +25,17 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61593801485340"
+    "615971940130404"
   ],
   "developer": [
-    "61593801485340"
+    "615971940130404"
   ],
   "vipuser": [
-    "61593801485340"
+    "615971940130404"
   ],
-  "author": "0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
-  "botName": "ᴋɴꫝɢʜᴛʙᴏᴛ",
-  "owner": "ᴋɴꫝɢʜᴛʙᴏᴛᴍᴀᴅᴇ ʙʏ 0xᴍʀᴋꫝɴɢ_ᴛᴀɴꫝɴ-ɪꜱʟᴀᴍ",
+  "author": "Yuji Broken💔",
+  "botName": "💔",
+  "owner": "Yuji Broken💔 Boy ",
   "version": "V1",
   "supportGroup": {
     "threadID": "1153310267307090",
@@ -88,8 +88,8 @@
     "whiteListIds": [],
     "notes": "if you enable this feature, only the ids in the whiteListIds section can use the bot"
   },
-  "nickNameBot": "ᴋɴꫝɢʜᴛʙᴏᴛ",
-  "prefix": "(",
+  "nickNameBot": "Broken",
+  "prefix": ".",
   "typingIndicator": {
     "enable": true,
     "onReply": false,
@@ -112,7 +112,7 @@
     "autoSyncMinIntervalMs": 21600000,
     "autoRefreshThreadInfoFirstTime": true
   },
-  "timeZone": "Asia/Dhaka",
+  "timeZone": "Kathmandu/Nepal",
   "credentials": {
     "gmailAccount": {
       "email": "maybesaim12@gmail.com",
